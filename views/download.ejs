@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Download File</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Download File</h1>
+
+    <p><strong>File Name:</strong> <%= file.originalName %></p>
+
+    <p><strong>Uploaded At:</strong> <%= file.uploadedAt.toLocaleString() %></p>
+
+    <p><strong>Downloads:</strong> <%= file.downloadCount %></p>
+
+    <a href="/download/<%= file.id %>" class="download-button">
+      Download File
+    </a>
+  </div>
+
+</body>
+</html>

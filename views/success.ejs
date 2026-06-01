@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Generated</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>QR Generated Successfully</h1>
+
+    <p><strong>File:</strong> <%= file.originalName %></p>
+
+    <img src="<%= file.qrCodeImage %>" class="qr-image" />
+
+    <p>
+      <strong>Download Link:</strong>
+      <a href="<%= file.downloadUrl %>" target="_blank">
+        <%= file.downloadUrl %>
+      </a>
+    </p>
+
+    <a href="/" class="link-button">Upload Another File</a>
+  </div>
+
+</body>
+</html>
